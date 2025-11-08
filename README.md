@@ -23,6 +23,7 @@
 
 ##### Note!
 Расширение не будет работать при наличии std::cin в коде
+
 <img src="std-cin.png" alt="ignoring std::cin" height="200">
 
 ## Контакты
